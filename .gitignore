@@ -6,3 +6,4 @@ riderModule.iml
 # Advent of Code: puzzle inputs en session token niet committen
 input/
 .token
+BenchmarkDotNet.Artifacts/
