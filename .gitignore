@@ -7,3 +7,4 @@ riderModule.iml
 input/
 .token
 BenchmarkDotNet.Artifacts/
+*.DotSettings.user
