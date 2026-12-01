@@ -1,5 +1,7 @@
 <Solution>
-  <Project Path="bench\Aoc2026.Benchmarks\Aoc2026.Benchmarks.csproj" Type="Classic C#" />
+  <Project Path="bench\Aoc2026.Benchmarks\Aoc2026.Benchmarks.csproj" Type="Classic C#">
+    <BuildType Solution="Debug|*" Project="Release" />
+  </Project>
   <Project Path="src\Aoc2024\Aoc2024.csproj" Type="Classic C#" />
   <Project Path="src\Aoc2026\Aoc2026.csproj" Type="Classic C#" />
   <Project Path="src\AocLib\AocLib.csproj" Type="Classic C#" />

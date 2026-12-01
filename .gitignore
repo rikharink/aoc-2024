@@ -8,3 +8,4 @@ input/
 .token
 BenchmarkDotNet.Artifacts/
 *.DotSettings.user
+.bdn/

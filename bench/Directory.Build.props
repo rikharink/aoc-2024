@@ -1,0 +1,6 @@
+<Project>
+    <!-- Benchmarks zijn alleen zinvol met geoptimaliseerde code: standaard Release (ook zonder -c). -->
+    <PropertyGroup>
+        <Configuration Condition="'$(Configuration)' == ''">Release</Configuration>
+    </PropertyGroup>
+</Project>

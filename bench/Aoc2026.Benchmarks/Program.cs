@@ -7,6 +7,11 @@ using BenchmarkDotNet.Running;
 //   dotnet run -c Release --project bench/Aoc2026.Benchmarks -- --day all    → alle dagen
 // Overige argumenten gaan door naar BenchmarkDotNet (bijv. --filter *Parse*, --job short).
 
+#if DEBUG
+Console.Error.WriteLine("Benchmarks moeten in Release draaien: dotnet run -c Release --project bench/Aoc2026.Benchmarks");
+return 1;
+#endif
+
 var rest = new List<string>();
 for (var i = 0; i < args.Length; i++)
 {
@@ -23,3 +28,4 @@ for (var i = 0; i < args.Length; i++)
 
 BenchmarkSwitcher.FromAssembly(typeof(DayBenchmarks).Assembly)
     .Run(rest.Count == 0 ? ["--filter", "*"] : rest.ToArray());
+return 0;
