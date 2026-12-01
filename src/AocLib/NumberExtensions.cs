@@ -2,6 +2,27 @@ namespace AocLib;
 
 public static class NumberExtensions
 {
+
+    public static int Multiply(this IEnumerable<int> numbers)
+    {
+        return numbers.Aggregate(1, (acc, n) => acc * n);
+    }
+
+    public static int Multiply<T>(this IEnumerable<T> items, Func<T, int> selector)
+    {
+        return items.Aggregate(1, (acc, item) => acc * selector(item));
+    }
+
+    public static long Multiply(this IEnumerable<long> numbers)
+    {
+        return numbers.Aggregate(1L, (acc, n) => acc * n);
+    }
+
+    public static long Multiply<T>(this IEnumerable<T> items, Func<T, long> selector)
+    {
+        return items.Aggregate(1L, (acc, item) => acc * selector(item));
+    }
+
     public static int Digits(this int n)
     {
         return n switch

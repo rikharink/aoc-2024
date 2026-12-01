@@ -3,3 +3,6 @@ obj/
 /packages/
 riderModule.iml
 /_ReSharper.Caches/
+# Advent of Code: puzzle inputs en session token niet committen
+input/
+.token

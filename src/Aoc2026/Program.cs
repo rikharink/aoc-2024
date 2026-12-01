@@ -1,0 +1,1 @@
+﻿return AdventOfCode.Run(args);
